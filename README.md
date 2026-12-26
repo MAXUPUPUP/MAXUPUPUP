@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm GUI SHIXIAO 👋
+# Hi, I'm GUI SHIXIAO 
 
 ### Full-Stack Engineer in the making | Bioinfo(AI) Enthusiast
 
